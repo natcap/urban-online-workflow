@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM python:3.9-bullseye
+FROM python:3.14-trixie
 RUN pip install uvicorn[standard] fastapi httpx sqlalchemy requests shapely
 
 EXPOSE 8000

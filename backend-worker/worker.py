@@ -774,7 +774,7 @@ def do_work(host, port, outputs_location):
             data['status'] = status
             requests.post(
                 f'{job_queue_url}{ENDPOINTS[job_type]}',
-                data=json.dumps(data)
+                json=data
             )
 
 
